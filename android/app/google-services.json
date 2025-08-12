@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "150077019018",
+    "project_id": "quickcash-c0ca3",
+    "storage_bucket": "quickcash-c0ca3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150077019018:android:3bd96ccf24e8f0293cee73",
+        "android_client_info": {
+          "package_name": "com.example.hackathon_cashease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbUfJdhN_Fila-Kie7uv_IPy4GJyh0HhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150077019018:android:8e75fe60591a22c83cee73",
+        "android_client_info": {
+          "package_name": "com.example.quickcash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbUfJdhN_Fila-Kie7uv_IPy4GJyh0HhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
